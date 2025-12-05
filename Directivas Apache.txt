@@ -1,0 +1,6 @@
+#Añadir las directivas HTTP
+
+GET
+PUT
+POST
+
